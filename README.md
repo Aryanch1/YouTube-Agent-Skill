@@ -2,11 +2,11 @@
 
 **By Aryanmouli Cherupalli**
 
-Thirty-one Claude Skills that together run the writing, planning, and review side of a YouTube channel: scripts, titles, thumbnails, edit lists, comments, weekly plans, niche research, retention fixes, Shorts, SEO, chapters, channel audits, and more. Twenty of the thirty-one are extra skills you will not find in the standard packs: a full faceless video pipeline, a persistent idea bank, a competitor teardown, a cross platform repurposing skill, a sponsor and brand deal helper, a thumbnail A/B concept tester, a series planner, a channel launch kit, community tab content, a podcast converter, a localization planner, a live stream planner, a script doctor, a monetization roadmap, a monthly report writer, a collab finder, a course builder, an email list builder, a 30 day Shorts series planner, and an evergreen topic finder.
+Thirty-two Claude Skills that together run the writing, planning, and review side of a YouTube channel: scripts, titles, thumbnails, edit lists, comments, weekly plans, niche research, retention fixes, Shorts, SEO, chapters, channel audits, and more. Twenty of the thirty-two are extra skills you will not find in the standard packs: a full faceless video pipeline, a persistent idea bank, a competitor teardown, a cross platform repurposing skill, a sponsor and brand deal helper, a thumbnail A/B concept tester, a series planner, a channel launch kit, community tab content, a podcast converter, a localization planner, a live stream planner, a script doctor, a monetization roadmap, a monthly report writer, a collab finder, a course builder, an email list builder, a 30 day Shorts series planner, and an evergreen topic finder.
 
 Every skill works two ways: with its slash command, or with plain words. You never have to memorize a command. Say what you want in a normal sentence and the matching skill does the work.
 
-## The 31 skills
+## The 32 skills
 
 | # | Command | What it does |
 |---|---------|--------------|
@@ -41,6 +41,7 @@ Every skill works two ways: with its slash command, or with plain words. You nev
 | 29 | /yt-email | Email list builder: a lead magnet matched to the niche, placement copy for description, pinned comment, and community post, plus a 3 email welcome sequence. |
 | 30 | /yt-shorts-series | A 30 day Shorts series around one theme: 30 ideas each with its hook line, a film 7 in one sitting batching plan, and a posting rhythm. |
 | 31 | /yt-evergreen | Evergreen finder: search driven topics scored for staying power, plus a refresh plan for old videos — new title, thumbnail, description, pinned comment — in priority order. |
+| 32 | /yt-help | The pack's own index: prints the full grouped list of all 32 commands with one line each, shows a plain-words example, and points you to the right skill when you name a topic. |
 
 ## How to install
 
